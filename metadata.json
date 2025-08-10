@@ -1,0 +1,5 @@
+{
+  "name": "Front Desk System",
+  "description": "A web application to manage patient queues and doctor appointments at a clinic. Front desk staff can manage patient queues, book appointments, and track patient progress.",
+  "requestFramePermissions": []
+}
